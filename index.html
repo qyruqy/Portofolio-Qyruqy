@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammad Dilah Alfharuqy — Management Professional, Administrative Expert, and Organizational Leader from Bogor, Indonesia." />
+  <meta name="author" content="Muhammad Dilah Alfharuqy" />
+  <meta property="og:title" content="Muhammad Dilah Alfharuqy — Portfolio" />
+  <meta property="og:description" content="Management Professional | Administrative Expert | Public Service Specialist" />
+  <meta property="og:type" content="website" />
+  <title>Muhammad Dilah Alfharuqy — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="Home">M<span>.</span>D<span>.</span>A</a>
+
+    <ul class="nav-links" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
+    <a href="#about"       class="mobile-nav-link">About</a>
+    <a href="#experience"  class="mobile-nav-link">Experience</a>
+    <a href="#skills"      class="mobile-nav-link">Skills</a>
+    <a href="#contact"     class="mobile-nav-link">Contact</a>
+  </div>
+
+
+  <!-- ═══════════════════════════════════
+       HERO
+  ═══════════════════════════════════ -->
+  <section id="hero" aria-label="Introduction">
+    <div class="hero-bg-orb hero-bg-orb-1" aria-hidden="true"></div>
+    <div class="hero-bg-orb hero-bg-orb-2" aria-hidden="true"></div>
+    <div class="hero-bg-grid" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Left: Text Content -->
+        <div class="hero-content">
+          <div class="hero-eyebrow" aria-label="Portfolio year">Portfolio — 2026</div>
+
+          <h1 class="hero-name">
+            Muhammad<br />
+            Dilah <em>Alfharuqy</em>
+          </h1>
+
+          <p class="hero-role" aria-live="polite">
+            <span class="typing-text" id="typingTarget" aria-label="Current role"></span><span class="cursor" id="typingCursor" aria-hidden="true"></span>
+          </p>
+
+          <blockquote class="hero-quote">
+            <span class="hero-quote-mark" aria-hidden="true">"</span>
+            <p>Kerja Keras, Pembelajaran, Konsistensi, dan Do'a Adalah Kunci Kesuksesan.</p>
+          </blockquote>
+
+          <div class="hero-actions">
+            <a href="#experience" class="btn-primary">
+              Lihat Pengalaman
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M7 1v12M1 7l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn-secondary">Hubungi Saya</a>
+          </div>
+        </div>
+
+        <!-- Right: Avatar -->
+        <div class="hero-avatar-wrap">
+          <div class="avatar-frame" aria-hidden="true">
+            <div class="avatar-ring avatar-ring-outer"></div>
+            <div class="avatar-ring avatar-ring-inner"></div>
+            <img
+              class="avatar-img"
+              src="fotoruqy.jpeg"
+              alt="Muhammad Dilah Alfharuqy"
+              width="300" height="300"
+              onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22><rect width=%22300%22 height=%22300%22 rx=%22150%22 fill=%22%23152236%22/><text x=%22150%22 y=%22170%22 font-family=%22serif%22 font-size=%2280%22 font-weight=%22bold%22 fill=%22%23c8a96e%22 text-anchor=%22middle%22>MDA</text></svg>'"
+            />
+            <div class="avatar-badge badge-left">📍 Bogor, ID</div>
+            <div class="avatar-badge badge-right">🎓 Manajemen</div>
+          </div>
+
+          <div class="hero-stats" role="list" aria-label="Statistics">
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-num">3+</div>
+              <div class="hero-stat-label">Pengalaman</div>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-num">10+</div>
+              <div class="hero-stat-label">Proyeksi</div>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-num">2</div>
+              <div class="hero-stat-label">Organisasi</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+      <span class="scroll-indicator-line"></span>
+      <span class="scroll-indicator-dot"></span>
+    </a>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+
+  <!-- ═══════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════ -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <div class="section-label">Tentang Saya</div>
+        <h2 class="section-title" id="about-title">Mahasiswa muda yang berdedikasi</h2>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Saya adalah mahasiswa <strong>Manajemen di Universitas Binaniaga Indonesia</strong> yang memiliki fondasi kuat dari latar belakang SMK Manajemen. Perjalanan akademis ini membentuk keahlian saya dalam administrasi perkantoran dan kepemimpinan organisasi yang terstruktur.</p>
+          <p>Pengalaman nyata di <strong>DPMPTSP Kabupaten Bogor</strong> sebagai PraKerIn memberikan wawasan langsung tentang dinamika lingkungan kerja pemerintahan — mulai dari pengelolaan arsip digital, entri data akurat, hingga pelayanan publik yang prima.</p>
+          <p>Pendekatan saya dalam bekerja selalu berlandaskan pada <strong>pertumbuhan strategis dan etika profesional yang teguh</strong> — karena saya percaya bahwa integritas adalah pondasi dari setiap pencapaian yang bermakna.</p>
+        </div>
+
+        <div class="about-details reveal" style="transition-delay:0.15s">
+          <div class="detail-card">
+            <div class="detail-card-label">Fokus Utama</div>
+            <div class="detail-card-value">Manajemen &amp; Administrasi Perkantoran</div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-card-label">Kampus</div>
+            <div class="detail-card-value">Universitas Binaniaga Indonesia <small>— Aktif</small></div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-card-label">Lokasi</div>
+            <div class="detail-card-value">Bogor, Jawa Barat <small>— Indonesia</small></div>
+          </div>
+          <div class="detail-card">
+            <div class="detail-card-label">Status</div>
+            <div class="detail-card-value">Aktif <span class="sparkle">✦</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+
+  <!-- ═══════════════════════════════════
+       EXPERIENCE
+  ═══════════════════════════════════ -->
+  <section id="experience" aria-labelledby="experience-title">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <div class="section-label">Pengalaman</div>
+        <h2 class="section-title" id="experience-title">Catatan Perjalanan</h2>
+        <p class="section-subtitle">Perjalanan dari ruang kelas hingga lingkungan kerja nyata, membangun kompetensi yang solid dan teruji.</p>
+      </header>
+
+      <div class="timeline" role="list">
+
+        <!-- Experience 1 -->
+        <article class="timeline-item reveal" role="listitem">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <h3 class="exp-org">DPMPTSP Kabupaten Bogor</h3>
+              <time class="exp-period">Jan — Apr 2025</time>
+            </div>
+            <div class="exp-role">Praktik Kerja Industri (PraKerIn)</div>
+            <ul class="exp-list">
+              <li>Membantu proses digitalisasi arsip fisik ke dalam sistem data yang lebih terstruktur.</li>
+              <li>Mengelola dan menyusun dokumen arsip sesuai dengan kebutuhan administrasi.</li>
+              <li>Memberikan pelayanan publik dengan informatif dan ramah terhadap pemohon.</li>
+              <li>Mendukung Proses pemeriksaan dan validasi dokumen perizinan.</li>
+            </ul>
+            <div class="exp-tags" aria-label="Skills used">
+              <span class="exp-tag">Data Entry</span>
+              <span class="exp-tag">Pengarsipan</span>
+              <span class="exp-tag">Pelayanan Publik</span>
+              <span class="exp-tag">Administrasi</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Experience 2 -->
+        <article class="timeline-item reveal" style="transition-delay:0.12s" role="listitem">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <h3 class="exp-org">Dewan Kerja Ranting</h3>
+              <time class="exp-period">2025 — 2028</time>
+            </div>
+            <div class="exp-role">Manajemen Data &amp; Strategi Administrasi</div>
+            <ul class="exp-list">
+              <li>Merancang dan mengimplementasikan strategi manajemen untuk kebutuhan organisasi.</li>
+              <li>Koordinasi lintas bidang dalam penyusunan program kerja atau kegiatan organisasi berlangsung.</li>
+              <li>Menyusun dan mengarsipkan dokumen organisasi secara teratur.</li>
+            </ul>
+            <div class="exp-tags" aria-label="Skills used">
+              <span class="exp-tag">Manajemen</span>
+              <span class="exp-tag">Strategi</span>
+              <span class="exp-tag">Koordinasi</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Experience 3 -->
+        <article class="timeline-item reveal" style="transition-delay:0.24s" role="listitem">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <div class="exp-card">
+            <div class="exp-header">
+              <h3 class="exp-org">Dewan Ambalan (Pradana)</h3>
+              <time class="exp-period">2024 — 2025</time>
+            </div>
+            <div class="exp-role">Pemimpin &amp; Koordinator</div>
+            <ul class="exp-list">
+              <li>Memimpin dan mendorong koordinasi saat program organisasi berlangsung.</li>
+              <li>Menyusun program pengembangan minat dan bakat anggota.</li>
+              <li>Membangun budaya dan adat yang positif dan produktif.</li>
+            </ul>
+            <div class="exp-tags" aria-label="Skills used">
+              <span class="exp-tag">Kepemimpinan</span>
+              <span class="exp-tag">Koordinasi</span>
+              <span class="exp-tag">Program Kerja</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"></div>
+
+
+  <!-- ═══════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════ -->
+  <section id="skills" aria-labelledby="skills-title">
+    <div class="container">
+
+      <header class="section-header reveal">
+        <div class="section-label">Keahlian</div>
+        <h2 class="section-title" id="skills-title">Kompetensi teknis &amp; interpersonal</h2>
+        <p class="section-subtitle">Kombinasi kemampuan teknis administratif dan soft skills yang diasah melalui pendidikan dan pengalaman langsung.</p>
+      </header>
+
+      <div class="skills-layout">
+
+        <!-- Technical Skills -->
+        <div class="reveal">
+          <h3 class="skills-category-title">Keahlian Teknis</h3>
+          <div class="skills-bars" role="list">
+
+            <div class="skill-item" role="listitem">
+              <div class="skill-item-label">
+                <span class="skill-name">Administrasi Perkantoran</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Administrasi Perkantoran 75%">
+                <div class="skill-bar-fill" data-width="75%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item" role="listitem">
+              <div class="skill-item-label">
+                <span class="skill-name">Microsoft Office</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Microsoft Office 75%">
+                <div class="skill-bar-fill" data-width="75%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item" role="listitem">
+              <div class="skill-item-label">
+                <span class="skill-name">Manajemen Data</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Manajemen Data 75%">
+                <div class="skill-bar-fill" data-width="75%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item" role="listitem">
+              <div class="skill-item-label">
+                <span class="skill-name">Pengarsipan</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Pengarsipan 85%">
+                <div class="skill-bar-fill" data-width="85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item" role="listitem">
+              <div class="skill-item-label">
+                <span class="skill-name">Manajemen Proyek</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-bar-track" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Manajemen Proyek 65%">
+                <div class="skill-bar-fill" data-width="65%"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="reveal" style="transition-delay:0.15s">
+          <h3 class="skills-category-title">Soft Skills</h3>
+          <div class="soft-grid" role="list">
+            <div class="soft-card" role="listitem">
+              <div class="soft-icon" aria-hidden="true">🎯</div>
+              <div class="soft-label">Kepemimpinan</div>
+              <div class="soft-desc">Memimpin tim &amp; program kerja</div>
+            </div>
+            <div class="soft-card" role="listitem">
+              <div class="soft-icon" aria-hidden="true">🤝</div>
+              <div class="soft-label">Komunikasi</div>
+              <div class="soft-desc">Efektif lisan &amp; tulisan</div>
+            </div>
+            <div class="soft-card" role="listitem">
+              <div class="soft-icon" aria-hidden="true">🧩</div>
+              <div class="soft-label">Problem Solving</div>
+              <div class="soft-desc">Analitis &amp; solutif</div>
+            </div>
+            <div class="soft-card" role="listitem">
+              <div class="soft-icon" aria-hidden="true">⚖️</div>
+              <div class="soft-label">Etika Kerja</div>
+              <div class="soft-desc">Integritas &amp; tanggung jawab</div>
+            </div>
+            <div class="soft-card" role="listitem">
+              <div class="soft-icon" aria-hidden="true">🏛️</div>
+              <div class="soft-label">Pelayanan Publik</div>
+              <div class="soft-desc">Orientasi pada masyarakat</div>
+            </div>
+            <div class="soft-card" role="listitem">
+              <div class="soft-icon" aria-hidden="true">📐</div>
+              <div class="soft-label">Organisasi</div>
+              <div class="soft-desc">Terstruktur &amp; sistematis</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider section-divider--gold" aria-hidden="true"></div>
+
+
+  <!-- ═══════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════ -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="contact-bg-orb" aria-hidden="true"></div>
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Left: Info -->
+        <div class="contact-info">
+          <header class="section-header reveal">
+            <div class="section-label">Kontak</div>
+            <h2 class="section-title" id="contact-title">Thanks a lot for reading!</h2>
+            <p class="section-subtitle">Terbuka untuk berkomunikasi, kolaborasi, maupun sekedar berdiskusi. Jangan ragu untuk menghubungi saya.</p>
+          </header>
+
+          <div class="contact-links reveal" style="transition-delay:0.1s">
+            <a class="contact-link" href="mailto:qyruqy@gmail.com" aria-label="Send email to qyruqy@gmail.com">
+              <div class="contact-link-icon" aria-hidden="true">✉️</div>
+              <div>
+                <div class="contact-link-label">Email</div>
+                <div class="contact-link-value">qyruqy1@gmail.com</div>
+              </div>
+            </a>
+            <a class="contact-link" href="tel:+6289532181016" aria-label="Call or WhatsApp +62 895-321-810-136">
+              <div class="contact-link-icon" aria-hidden="true">📞</div>
+              <div>
+                <div class="contact-link-label">Telepon / WhatsApp</div>
+                <div class="contact-link-value">+62 895-321-810-136</div>
+              </div>
+            </a>
+            <a class="contact-link" href="https://instagram.com/muhammadruqy1" target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram @muhammadruqy1">
+              <div class="contact-link-icon" aria-hidden="true">📸</div>
+              <div>
+                <div class="contact-link-label">Instagram</div>
+                <div class="contact-link-value">@muhammadruqy1</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <form id="contactForm" class="contact-form reveal" style="transition-delay:0.2s" action="https://formsubmit.co/qyruqy1@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="Pesan dari Situs Portofolio" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+
+          <div class="form-group">
+            <label class="form-label" for="fname">Nama Lengkap</label>
+            <input class="form-input" id="fname" name="name" type="text" placeholder="Masukkan nama Anda" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="femail">Alamat Email</label>
+            <input class="form-input" id="femail" name="email" type="email" placeholder="email@anda.com" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="fmsg">Pesan</label>
+            <textarea class="form-textarea" id="fmsg" name="message" placeholder="Tulis pesan Anda di sini..." rows="4" required></textarea>
+          </div>
+          <button class="form-submit" type="submit" aria-label="Send message">
+            <span class="form-submit-text">Kirim Pesan</span>
+            <span class="form-submit-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#hero" class="footer-logo" aria-label="Back to top">MDA</a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <ul class="footer-links" role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <p class="footer-copy">© 2025 Muhammad Dilah Alfharuqy</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Mobile quick navigation">
+    <button class="mobile-nav-btn active" data-target="#hero" aria-label="Go to Home">
+      <span class="mobile-nav-icon" aria-hidden="true">🏠</span>
+      <span class="mobile-nav-label">Home</span>
+    </button>
+    <button class="mobile-nav-btn" data-target="#experience" aria-label="Go to Work">
+      <span class="mobile-nav-icon" aria-hidden="true">💼</span>
+      <span class="mobile-nav-label">Work</span>
+    </button>
+    <button class="mobile-nav-btn" data-target="#skills" aria-label="Go to Skills">
+      <span class="mobile-nav-icon" aria-hidden="true">⭐</span>
+      <span class="mobile-nav-label">Skills</span>
+    </button>
+    <button class="mobile-nav-btn" data-target="#contact" aria-label="Go to Contact">
+      <span class="mobile-nav-icon" aria-hidden="true">✉️</span>
+      <span class="mobile-nav-label">Contact</span>
+    </button>
+  </nav>
+
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
